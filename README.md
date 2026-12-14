@@ -41,21 +41,6 @@ into practical projects.
 - Modern web application development
 - AI-assisted software development
 
-## 💡 What I'm Building
-
-### ImariFlow
-A personal finance web application focused on helping people
-manage and understand their money.
-
-Currently developing and improving the application while
-exploring modern web technologies and database management.
-
-I started building ImariFlow because I wanted a convenient way to record and keep track of all my income and expenses at any time, from anywhere.
-
-I wanted a solution that would allow me to access my financial records whenever I needed them, stay organized, and better understand how I manage my money.
-
-Rather than relying on existing solutions alone, I decided to build my own application, turning a personal need into a practical software development project while improving my skills and learning new technologies..  
-
 ## 🎯 My Interests
 
 - Software Engineering
